@@ -48,9 +48,9 @@ We also don't ship findings we can't reproduce twice. If a result doesn't hold u
 
 ## Who we are
 
-**Dr. Lena Gan, CFP®** *(Gen X)* — Financial planning researcher with 20+ years in practice. Works in survey methodology and behavioral finance, primarily with public microdata through a Total Survey Error framework. Published in the *Journal of Financial Planning*; presented at BSPA (Harvard Kennedy School) and AAFCS. Spent two decades giving households advice, and now spends her time asking which parts of it still hold.
+**Lena Gan, PhD CFP®** *(Gen X)* — Financial planning researcher with 20+ years in practice. Works in survey methodology and behavioral finance, primarily with public microdata through a Total Survey Error framework. Published in the *Journal of Financial Planning*; . Spent two decades giving households advice, and now spends her time asking which parts of it still hold.
 
-**Sara Kay** *(Gen Z)* — Site Reliability Engineer. Data engineering, reproducible pipelines, and the unglamorous work of making sure the number you got yesterday is the same number you get today. Also the person the advice was being handed *to*, which turns out to be a useful vantage point. [sarakay.me](https://sarakay.me)
+**Sara Kay, MSc.** *(Gen Z)* — Site Reliability Engineer. Data engineering, reproducible pipelines, and the unglamorous work of making sure the number you got yesterday is the same number you get today. Also the person the advice was being handed *to*, which turns out to be a useful vantage point. Presented at the AI & Tech Conference (University of Virginia's Business School), Behavioral Science & Policy Association organized by the Harvard Kennedy School of Business and the American Association of Family and Consumer Science (AAFCS) [sarakay.me](https://sarakay.me)
 
 We are also mother and daughter, which means the generational disagreement at the center of this research is not hypothetical. It happens over dinner. We've decided the honest thing to do is publish it.
 
