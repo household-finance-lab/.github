@@ -1,5 +1,7 @@
 # Household Finance Lab
 
+[Project 1: Two Ways to Get a Zero](https://github.com/household-finance-lab/project-01) · [Project 2: The Five-Point Difference](https://github.com/household-finance-lab/project-02) · [Project 3: Cash in Hand, Debt on the Card](https://github.com/household-finance-lab/project-03) · [Project 4: Self-Discipline, Impulsivity, Planning Horizon, and Financial Well-Being](https://github.com/household-finance-lab/project-04)
+
 **Open research on how households make financial decisions — and how changing economic conditions and technology shape those decisions.**
 
 A two-person lab: a household finance researcher and a site reliability engineer. One of us knows what question is worth asking. The other knows how to make the code run, reproducibly, in public.
