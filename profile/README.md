@@ -9,7 +9,7 @@ One of us is Gen X. One of us is Gen Z. That's not a fun fact — it's the resea
 - [Project 01: Two Ways to Get a Zero](https://github.com/household-finance-lab/project-01)
 - [Project 02: The Five-Point Difference](https://github.com/household-finance-lab/project-02)
 - [Project 03: Cash in Hand, Debt on the Card](https://github.com/household-finance-lab/project-03)
-- [Project 04: Self-Discipline, Impulsivity, Planning Horizon, and Financial Well-Being](https://github.com/household-finance-lab/project-04)
+- [Project 04: Same Money, Different Feelings](https://github.com/household-finance-lab/project-04)
 
 ---
 
@@ -73,6 +73,13 @@ Most of the people we write for are researchers, not software engineers. You do 
 It's the readable version of each study: **what, why, how, and so what.**
 
 Technical enough to learn from, clear enough to read without a journal subscription.
+
+Read them:
+
+- [No. 1: Two Ways to Get a Zero](https://github.com/household-finance-lab/project-01/blob/main/docs/empirically-yours-01-two-ways-to-get-a-zero.md)
+- [No. 2: The Five-Point Difference](https://github.com/household-finance-lab/project-02/blob/main/docs/empirically-yours-02-the-five-point-difference.md)
+- [No. 3: Cash in Hand, Debt on the Card](https://github.com/household-finance-lab/project-03/blob/main/docs/empirically-yours-03.md)
+- [No. 4: Same Money, Different Feelings](https://github.com/household-finance-lab/project-04/blob/main/docs/empirically-yours.md)
 
 And if the result surprises us? **That part stays in.**
 
